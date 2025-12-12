@@ -1,0 +1,16 @@
+{
+  "require": {
+    "boss/chocolate-library": "dev-main"
+  },
+  "repositories": [
+    {
+      "type": "path",
+      "url": "../my-chocolate-library"
+    }
+  ],
+  "autoload": {
+    "psr-4": {
+      "App\\": "src/"
+    }
+  }
+}

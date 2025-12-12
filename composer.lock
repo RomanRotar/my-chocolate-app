@@ -1,0 +1,44 @@
+{
+    "_readme": [
+        "This file locks the dependencies of your project to a known state",
+        "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
+        "This file is @generated automatically"
+    ],
+    "content-hash": "63b0a466f01dd018df0029effbd4a993",
+    "packages": [
+        {
+            "name": "boss/chocolate-library",
+            "version": "dev-main",
+            "dist": {
+                "type": "path",
+                "url": "../my-chocolate-library",
+                "reference": "64666cc6d170af0a2b740a2b6161df29683b2e11"
+            },
+            "require-dev": {
+                "phpstan/phpstan": "^1.9",
+                "squizlabs/php_codesniffer": "^3.7"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "ChocolateLib\\": "src/"
+                }
+            },
+            "description": "Библиотека для создания шоколадных снэков и фабрик",
+            "transport-options": {
+                "relative": true
+            }
+        }
+    ],
+    "packages-dev": [],
+    "aliases": [],
+    "minimum-stability": "stable",
+    "stability-flags": {
+        "boss/chocolate-library": 20
+    },
+    "prefer-stable": false,
+    "prefer-lowest": false,
+    "platform": {},
+    "platform-dev": {},
+    "plugin-api-version": "2.9.0"
+}
